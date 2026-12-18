@@ -94,7 +94,7 @@ export function wallSuffix(walls: Record<string, number>, x: number, y: number, 
   return backU && backV ? "_3" : backU ? "_1" : backV ? "_2" : "";
 }
 
-// ---------- Standalone static isometric sprite index (served via Worker / R2 /studio-assets) ----------
+// ---------- Standalone static isometric sprite index ----------
 interface BuildingSpriteRecord {
   path: string;
   anchor: Vec;
@@ -133,8 +133,7 @@ interface SpriteIndex {
 let spriteIndexPromise: Promise<SpriteIndex | null> | null = null;
 function loadSpriteIndex(): Promise<SpriteIndex | null> {
   if (!spriteIndexPromise) {
-    // Load the hashed static sprite index directly from Workers Assets (automatic ETag + immutable caching,
-    // zero Worker invocations) and clear the cached promise on failure so transient blips recover.
+    // Clear failed requests so a temporary error does not disable sprites until reload.
     const pending = fetch(spriteIndexUrl)
       .then((res) => (res.ok ? (res.json() as Promise<SpriteIndex>) : null))
       .catch(() => null)
@@ -154,7 +153,7 @@ export function preloadSpriteIndex() {
 
 export function assetUrl(relativePath: string): string | null {
   const clean = relativePath.replace(/^\/+/, "");
-  return `https://plan-assets.clashk.ing/${clean}`;
+  return `/${clean}`;
 }
 
 const kitCache = new Map<string, Promise<LoadedKit>>();
@@ -373,7 +372,7 @@ export function catalogSprite(
 
       // Mounted Guardian overlay on TH18 Town Hall & TH19 Guardian Shrine.
       // Base sprites for both structures are unoccupied; composite the Guardian at the
-      // roof anchor (`sc_origin - [12, -6]`) matching `src/render_reconstructed.py`.
+      // roof anchor (`sc_origin - [12, -6]`).
       let overlay: CatalogOverlay | null = null;
       if (gSpec && gImg && !trapRec) {
         const bRec = rec as BuildingSpriteRecord;

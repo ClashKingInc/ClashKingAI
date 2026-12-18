@@ -5,7 +5,7 @@ import { CircleX, Eraser, EyeOff, Film, Link2, Pause, Pencil, Play, Plus, Sparkl
 import { useEffect, useMemo, useState } from "react";
 import type { Approach, ArmyRecipe, SavedArmy } from "../api";
 import { deleteArmy, importArmyLink, loadIdeas, presetArmies } from "../actions";
-import { ART, CDN, display, iconFor, slugify } from "../assets";
+import { ART, ART_ROOT, display, iconFor, slugify } from "../assets";
 import { hasStandaloneEquipmentPreview, isDirectionalEquipment, orderedSteps, type Plan, type PlanItem } from "../plan";
 import { ideaItems } from "../idea";
 import { S, useStore, canEdit } from "../store";
@@ -73,7 +73,7 @@ function ArmyStrip({ army }: { army: SavedArmy }) {
     <div className="icon-strip">
       {pieces.map(({ entry, total }) => {
         if (!entry) return null;
-        const art = CDN + "/" + entry.art;
+        const art = ART_ROOT + "/" + entry.art;
         const { name, slug, group } = entry;
         const placed = placedCountForEntry(used, entry);
         const remaining = Math.max(0, total - placed);
@@ -126,7 +126,7 @@ function PlanningPalette() {
       </div>}
       <div className="icon-strip palette-items">
         {shown.map((entry) => {
-          const art = CDN + "/" + entry.art;
+          const art = ART_ROOT + "/" + entry.art;
           const active = placing?.name === entry.name;
           const area = entry.group === "spells" || hasStandaloneEquipmentPreview(entry.slug) || spells.some((spell) => spell.slug === entry.slug && spell.kind === "equipment");
           return <button type="button" key={entry.group + entry.slug} className="unit" title={entry.name} aria-pressed={active}

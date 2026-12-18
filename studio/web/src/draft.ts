@@ -5,7 +5,7 @@ import type { Doc } from "./edit";
 import { emptyPlan, type Plan } from "./plan";
 import { S, useStore, type Mode } from "./store";
 
-const DRAFT_STORAGE_KEY = "clashking.studio.draft.v1";
+const DRAFT_STORAGE_KEY = "base-studio.draft.v2";
 export const DRAFT_TTL_MS = 24 * 60 * 60 * 1000;
 
 export interface LocalDraft {

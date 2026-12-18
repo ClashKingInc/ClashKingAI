@@ -37,7 +37,7 @@ npm run dev
 
 Open `http://127.0.0.1:5180`.
 
-- Public CDN artwork requires an internet connection.
+- The editor serves the included artwork locally. Run `npm run assets` in `studio/web` to rebuild the sprite index and check the files.
 - Hosted accounts and collaboration are unavailable.
 
 ## Optional Runpod GPU Queue Worker

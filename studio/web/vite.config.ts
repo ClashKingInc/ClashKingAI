@@ -58,7 +58,7 @@ function mapArtwork(): Plugin {
     },
     load(id) {
       if (id !== "\0" + mapArtId) return;
-      const file = join(spritePack, "manifest.json");
+      const file = join(spritePack, "../studio/generated/artwork.json");
       this.addWatchFile(file);
       type MapSprite = {
         class_name: string;
@@ -77,11 +77,7 @@ function mapArtwork(): Plugin {
         wall_composites: (MapSprite & { base_export_name: string })[];
       };
       const sources = new Map<string, string>();
-      const source = (row: MapSprite) => {
-        const path = join(spritePack, row.path);
-        if (!sources.has(path)) sources.set(path, "art" + sources.size);
-        return sources.get(path);
-      };
+      const source = (row: MapSprite) => JSON.stringify("/" + row.path);
       const reference = (row: MapSprite) =>
         `{ url: ${source(row)}, anchor: ${JSON.stringify(row.tile_ground_anchor)} }`;
       const entries = pack.buildings.flatMap((row) => {
@@ -125,6 +121,7 @@ function mapArtwork(): Plugin {
 }
 
 export default defineConfig({
+  publicDir: spritePack,
   plugins: [localApi, react(), studioCatalogPlugin(), mapArtwork()],
   build: { outDir: "../dist", emptyOutDir: true, target: "es2020" },
   server: {

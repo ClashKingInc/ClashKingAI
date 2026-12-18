@@ -1,7 +1,7 @@
 import catalogue from "virtual:studio-army-catalog";
 import { buildingArtwork, spellFactorySprite, spriteKey } from "./kit";
 import type { Approach, SourceInfo, Vec } from "../api";
-import { CDN, display, iconFor, isTrapFamily, slugify } from "../assets";
+import { ART_ROOT, display, iconFor, isTrapFamily, slugify } from "../assets";
 import { type BuildingSwap, type Doc, type DocBuilding, type Selection, isGuardianHost, isHeroPost, wcell, center } from "../edit";
 import { type Impact, type PlanItem, isEquipmentSlug, isPointSpell, SPELL_TINT, usesTargetGuide } from "../plan";
 import type { Peer } from "../store";
@@ -103,7 +103,7 @@ export function buildingSprite(catalog: Map<string, CatalogSprite | null>, b: Do
   return catalog.get(spriteKey(b, turn, thCenter)) ?? null;
 }
 
-/** Fallback when no native sprite exists yet: a soft footprint tile with the building or trap CDN artwork. */
+/** Fallback when no native sprite exists yet: a soft footprint tile with the building or trap artwork. */
 function drawFallbackBuilding(ctx: CanvasRenderingContext2D, cam: Camera, b: DocBuilding) {
   const trap = isTrapFamily(b.family);
   diamond(ctx, cam, b.x + 0.12, b.y + 0.12, b.fp - 0.24);
@@ -119,7 +119,7 @@ function drawFallbackBuilding(ctx: CanvasRenderingContext2D, cam: Camera, b: Doc
   const [cx, cy] = cam.toScreen(b.x + b.fp / 2, b.y + b.fp / 2);
   const size = b.fp * cam.step[0] * cam.scale * (trap ? 1.05 : 1.15);
   if (img) {
-    // Preserve the CDN image's natural aspect ratio so non-square fallback buildings never squish.
+    // Preserve the icon's natural aspect ratio so non-square fallback buildings never squish.
     const aspect = img.naturalWidth && img.naturalHeight ? img.naturalWidth / img.naturalHeight : 1;
     const w = aspect >= 1 ? size : size * aspect;
     const h = aspect >= 1 ? size / aspect : size;
@@ -639,7 +639,7 @@ export function drawScene(ctx: CanvasRenderingContext2D, cam: Camera, R: RenderI
         const gy = showBuilding ? yy - (destroyed ? 22 : 13) : yy;
         if (defenderDead) {
           if (isGuardianHost(b)) {
-            const gImg = icon(`${CDN}/guardians/${slugify(b.defender.name)}/icon.webp`);
+            const gImg = icon(`${ART_ROOT}/guardians/${slugify(b.defender.name)}/icon.webp`);
             badge(ctx, x, gy, gImg ? "" : "✕", "#252a39", "#fff");
             if (gImg) {
               ctx.save();
@@ -819,7 +819,7 @@ export function drawRemoteTargetGuide(ctx: CanvasRenderingContext2D, cam: Camera
     labelled.add(key);
     const piece = previewCatalogue.get(key);
     const title = piece?.name || display(slug);
-    const img = icon(piece ? CDN + "/" + piece.art : iconFor(slug));
+    const img = icon(piece ? ART_ROOT + "/" + piece.art : iconFor(slug));
     const [x, y] = cam.toScreen(item.x, item.y);
     const label = name + " · " + title;
     const padding = 7, imageSpace = img ? 25 : 0, height = 27;
@@ -861,7 +861,7 @@ export function drawPeerCursors(ctx: CanvasRenderingContext2D, cam: Camera, peer
     ctx.fillStyle = p.color; ctx.strokeStyle = "#000"; ctx.lineWidth = 1.2; ctx.fill(); ctx.stroke();
     const avatar = p.avatarUrl ? icon(p.avatarUrl) : null;
     const padLeft = avatar ? 22 : 7;
-    ctx.font = "600 12px ClashKing, system-ui";
+    ctx.font = "600 12px system-ui";
     const tw = ctx.measureText(p.name).width;
     const pillW = tw + padLeft + 8;
     roundRect(ctx, 12, 18, pillW, 22, 11);
@@ -1393,7 +1393,7 @@ function drawPlan(ctx: CanvasRenderingContext2D, cam: Camera, R: RenderInput) {
       const [x, y] = cam.toScreen(it.x, it.y);
       ctx.save();
       ctx.globalAlpha = Math.min(1, p);
-      ctx.font = "600 14px ClashKing, system-ui";
+      ctx.font = "600 14px system-ui";
       const w = ctx.measureText(it.text).width + 20;
       roundRect(ctx, x - w / 2, y - 15, w, 30, 15); ctx.fillStyle = "rgba(14,14,17,.88)"; ctx.fill();
       ctx.lineWidth = sel ? 2 : 1.5; ctx.strokeStyle = it.color; ctx.stroke();
@@ -1405,7 +1405,7 @@ function drawPlan(ctx: CanvasRenderingContext2D, cam: Camera, R: RenderInput) {
 const rank = (it: PlanItem) => (it.kind === "spell" ? 0 : it.kind === "arrow" || it.kind === "path" ? 1 : it.kind === "destroy" ? 1.5 : 2);
 
 export function spellIconUrl(slug: string) {
-  return isEquipmentSlug(slug) ? `${CDN}/equipment/${slug}.webp` : `${CDN}/spells/${slug}.webp`;
+  return isEquipmentSlug(slug) ? `${ART_ROOT}/equipment/${slug}.webp` : `${ART_ROOT}/spells/${slug}.webp`;
 }
 function hexA(hex: string, a: number) {
   const n = parseInt(hex.slice(1), 16);
@@ -1436,7 +1436,7 @@ function drawIdea(ctx: CanvasRenderingContext2D, cam: Camera, idea: Approach, no
     ctx.beginPath(); ctx.arc(x, y, 8, 0, TAU); ctx.fillStyle = m.color || "#ffcf94"; ctx.fill();
     ctx.lineWidth = 2.5; ctx.strokeStyle = "#140f0a"; ctx.stroke();
     if (m.label) {
-      ctx.font = "600 12px ClashKing, system-ui";
+      ctx.font = "600 12px system-ui";
       const w = ctx.measureText(m.label).width + 14;
       roundRect(ctx, x + 12, y - 11, w, 22, 11); ctx.fillStyle = "rgba(14,14,17,.9)"; ctx.fill();
       ctx.fillStyle = m.color || "#ffcf94"; ctx.fillText(m.label, x + 19, y + 4);

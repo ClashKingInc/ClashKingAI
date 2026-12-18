@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run typecheck && vite build",
+    "build": "npm run assets && npm run typecheck && vite build",
     "typecheck": "tsc --noEmit && tsc -p tsconfig.server.json",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "assets": "node ../../scripts/build-artwork.mjs"
   },
   "dependencies": {
     "effect": "^4.0.0",
