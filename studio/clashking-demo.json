@@ -1,0 +1,1754 @@
+{
+  "buildings": [
+    {
+      "family": "town_hall",
+      "footprint_tiles": 4,
+      "attributes": {
+        "level": {
+          "value": 19
+        },
+        "th_variant": {
+          "value": "original"
+        }
+      },
+      "grid_top_left": [
+        6,
+        6
+      ],
+      "grid_center": [
+        -14,
+        -14
+      ]
+    }
+  ],
+  "walls": [
+    {
+      "grid_cell": [
+        3,
+        29
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        3,
+        31
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        4,
+        28
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        4,
+        29
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        4,
+        31
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        4,
+        32
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        5,
+        27
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        5,
+        28
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        5,
+        32
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        5,
+        33
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        6,
+        33
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        6,
+        34
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        8,
+        24
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        8,
+        34
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        9,
+        24
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        9,
+        25
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        9,
+        33
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        9,
+        34
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        10,
+        25
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        10,
+        26
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        10,
+        32
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        10,
+        33
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        11,
+        26
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        11,
+        27
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        12,
+        27
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        12,
+        28
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        13,
+        28
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        13,
+        29
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        14,
+        28
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        14,
+        29
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        15,
+        17
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        15,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        15,
+        27
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        15,
+        28
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        16,
+        16
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        16,
+        17
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        16,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        16,
+        20
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        16,
+        26
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        16,
+        27
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        16,
+        36
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        17,
+        20
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        17,
+        21
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        17,
+        36
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        17,
+        37
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        18,
+        16
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        18,
+        20
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        18,
+        21
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        18,
+        22
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        18,
+        37
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        18,
+        38
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        16
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        17
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        20
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        22
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        23
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        33
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        34
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        35
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        36
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        37
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        38
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        19,
+        39
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        20,
+        17
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        20,
+        18
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        20,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        20,
+        39
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        20,
+        40
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        21,
+        11
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        21,
+        13
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        21,
+        18
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        21,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        21,
+        37
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        21,
+        40
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        21,
+        41
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        22,
+        10
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        22,
+        11
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        22,
+        13
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        22,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        22,
+        20
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        22,
+        30
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        22,
+        37
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        23,
+        9
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        23,
+        10
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        23,
+        13
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        23,
+        29
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        23,
+        30
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        23,
+        37
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        24,
+        12
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        24,
+        13
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        24,
+        28
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        24,
+        29
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        24,
+        30
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        24,
+        37
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        24,
+        38
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        25,
+        17
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        25,
+        30
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        25,
+        31
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        26,
+        6
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        26,
+        12
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        26,
+        16
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        26,
+        17
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        26,
+        31
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        26,
+        32
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        6
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        7
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        12
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        13
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        15
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        16
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        25
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        32
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        33
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        27,
+        35
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        28,
+        7
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        28,
+        8
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        28,
+        25
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        28,
+        26
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        28,
+        33
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        28,
+        34
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        28,
+        35
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        29,
+        3
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        29,
+        7
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        29,
+        8
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        29,
+        9
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        29,
+        25
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        29,
+        26
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        29,
+        27
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        29,
+        33
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        29,
+        34
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        30,
+        3
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        30,
+        4
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        30,
+        6
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        30,
+        7
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        30,
+        9
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        30,
+        10
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        30,
+        22
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        30,
+        27
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        30,
+        28
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        4
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        5
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        6
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        10
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        11
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        22
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        23
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        25
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        28
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        31,
+        29
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        32,
+        5
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        32,
+        6
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        32,
+        23
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        32,
+        24
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        32,
+        25
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        32,
+        29
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        32,
+        30
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        33,
+        6
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        33,
+        7
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        33,
+        24
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        33,
+        25
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        34,
+        7
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        34,
+        8
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        34,
+        18
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        34,
+        20
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        34,
+        25
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        34,
+        26
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        35,
+        17
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        35,
+        18
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        35,
+        20
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        35,
+        21
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        35,
+        26
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        35,
+        27
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        36,
+        16
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        36,
+        17
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        36,
+        21
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        36,
+        22
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        37,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        37,
+        22
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        37,
+        23
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        38,
+        18
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        38,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        39,
+        18
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        39,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        39,
+        23
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        40,
+        19
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        40,
+        20
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        40,
+        22
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        40,
+        23
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        41,
+        20
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        41,
+        21
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    },
+    {
+      "grid_cell": [
+        41,
+        22
+      ],
+      "family": "wall",
+      "level": 19,
+      "status": "observed"
+    }
+  ]
+}
