@@ -1,7 +1,4 @@
-// Authentic Clash artwork from the ClashKing asset CDN (clashking_assets repo).
-// In Discord Activity mode, CDN requests route through `/.proxy/cdn`.
-
-export const CDN = "https://assets.clashk.ing";
+export const ART_ROOT = "/art";
 
 export function slugify(name: string): string {
   return name.toLowerCase().replace(/\./g, "").replace(/[\s-]+/g, "_").replace(/[^a-z0-9_']/g, "");
@@ -33,44 +30,43 @@ export type ArtKind = "troop" | "hero" | "pet" | "spell" | "equipment" | "siege"
 /** Resolve the best icon for a game name. Returns null when no verified asset exists. */
 export function iconFor(name: string, kind: ArtKind = "auto"): string | null {
   const s = slugify(name);
-  if ((kind === "hero" || kind === "auto") && HEROES.has(s)) return `${CDN}/heroes/${s}/icon.webp`;
-  if ((kind === "pet" || kind === "auto") && PETS.has(s)) return `${CDN}/pets/${s}/icon.webp`;
-  if ((kind === "equipment" || kind === "auto") && EQUIPMENT.has(s)) return `${CDN}/equipment/${s}.webp`;
+  if ((kind === "hero" || kind === "auto") && HEROES.has(s)) return `${ART_ROOT}/heroes/${s}/icon.webp`;
+  if ((kind === "pet" || kind === "auto") && PETS.has(s)) return `${ART_ROOT}/pets/${s}/icon.webp`;
+  if ((kind === "equipment" || kind === "auto") && EQUIPMENT.has(s)) return `${ART_ROOT}/equipment/${s}.webp`;
   const spell = s.endsWith("_spell") ? s : `${s}_spell`;
-  if ((kind === "spell" || kind === "auto") && (SPELLS.has(s) || SPELLS.has(spell))) return `${CDN}/spells/${SPELLS.has(s) ? s : spell}.webp`;
+  if ((kind === "spell" || kind === "auto") && (SPELLS.has(s) || SPELLS.has(spell))) return `${ART_ROOT}/spells/${SPELLS.has(s) ? s : spell}.webp`;
   if (kind === "spell") return null;
-  return `${CDN}/troops/${TROOP_ALIAS[s] || s}/icon.webp`;
+  return `${ART_ROOT}/troops/${TROOP_ALIAS[s] || s}/icon.webp`;
 }
 
 export function buildingIcon(family: string, level?: number | null): string {
   if (TRAP_FAMILIES.has(family)) {
-    return `${CDN}/traps/home-village/${family}/level_${level || 1}.webp`;
+    return `${ART_ROOT}/traps/home-village/${family}/level_${level || 1}.webp`;
   }
   const f = family === "x_bow" ? "x-bow" : family === "multi_archer_tower" ? "multi-archer_tower" : family === "multi_gear_tower" ? "multi-gear_tower"
     : family === "builder_s_hut" || family === "builders_hut" ? "builder's_hut" : family === "b_o_b_s_hut" ? "bob's_hut"
     : family === "hero_flag" || family === "hero_banner" ? "hero_hall" : family;
-  return `${CDN}/buildings/home-village/${f}/level_${level || 1}.webp`;
+  return `${ART_ROOT}/buildings/home-village/${f}/level_${level || 1}.webp`;
 }
 
-export const townHallIcon = (level?: number | null) => `${CDN}/buildings/home-village/town_hall/level_${level || 19}.webp`;
+export const townHallIcon = (level?: number | null) => `${ART_ROOT}/buildings/home-village/town_hall/level_${level || 19}.webp`;
 
 // Mode and UI artwork (Clash concepts → real assets).
 export const ART = {
-  crown: `${CDN}/logos/crown-arrow-dark-bg/ClashKing-1.png`,
   scan: townHallIcon(19),
-  edit: `${CDN}/buildings/home-village/builder's_hut/level_1.webp`,
-  plan: `${CDN}/icons/Icon_HV_Clan_War.png`,
-  battle: `${CDN}/icons/Icon_HV_Attack.png`,
-  star: `${CDN}/icons/Icon_HV_Attack_Star.png`,
-  sword: `${CDN}/icons/Icon_HV_Sword.png`,
-  shield: `${CDN}/icons/Icon_HV_Shield.png`,
-  wall: `${CDN}/buildings/home-village/wall/level_18.webp`,
-  trap: `${CDN}/traps/home-village/giant_bomb/level_12.webp`,
-  xbow: `${CDN}/buildings/home-village/x-bow/level_12.webp`,
-  airDefense: `${CDN}/buildings/home-village/air_defense/level_16.webp`,
-  cannon: `${CDN}/buildings/home-village/cannon/level_21.webp`,
-  podium: `${CDN}/icons/Icon_HV_Podium.png`,
-  flag: `${CDN}/icons/Icon_HV_Start_Flag.png`,
+  edit: `${ART_ROOT}/buildings/home-village/builder's_hut/level_1.webp`,
+  plan: `${ART_ROOT}/icons/Icon_HV_Clan_War.png`,
+  battle: `${ART_ROOT}/icons/Icon_HV_Attack.png`,
+  star: `${ART_ROOT}/icons/Icon_HV_Attack_Star.png`,
+  sword: `${ART_ROOT}/icons/Icon_HV_Sword.png`,
+  shield: `${ART_ROOT}/icons/Icon_HV_Shield.png`,
+  wall: `${ART_ROOT}/buildings/home-village/wall/level_18.webp`,
+  trap: `${ART_ROOT}/traps/home-village/giant_bomb/level_12.webp`,
+  xbow: `${ART_ROOT}/buildings/home-village/x-bow/level_12.webp`,
+  airDefense: `${ART_ROOT}/buildings/home-village/air_defense/level_16.webp`,
+  cannon: `${ART_ROOT}/buildings/home-village/cannon/level_21.webp`,
+  podium: `${ART_ROOT}/icons/Icon_HV_Podium.png`,
+  flag: `${ART_ROOT}/icons/Icon_HV_Start_Flag.png`,
 };
 
 export function display(s: string): string {

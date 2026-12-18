@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import type { SpellLevelOption } from "../api";
 import { changeSelectedLevels } from "../actions";
-import { ART, CDN, display, iconFor, slugify, townHallIcon } from "../assets";
+import { ART, ART_ROOT, display, iconFor, slugify, townHallIcon } from "../assets";
 import { deleteSelection, duplicateSelection, isGuardianHost, isHeroPost, rotateSelection, selectAllOfFamily, selectionLevelEdit, wallGroup, EMPTY_SEL, type DocBuilding } from "../edit";
 import { isEquipmentSlug, PLAN_COLORS, resolveSpellLevel } from "../plan";
 import { S, useStore, canEdit, type Mode } from "../store";
@@ -27,7 +27,7 @@ export function TopBar({ onExport }: { onExport: () => void }) {
   return (
     <header className="topbar">
       <div className="brand glass">
-        <img className="crown" src={ART.crown} alt="ClashKing" />
+        <img className="crown" src={ART.scan} alt="" />
         {scan && (
           <div className="titles">
             <small className="brand-stats">
@@ -366,7 +366,7 @@ function LevelDropdown({
 function defenderIconUrl(b: DocBuilding): string | null {
   if (!b.defender) return null;
   return b.defender.damage_kind === "guardian"
-    ? `${CDN}/guardians/${slugify(b.defender.name)}/icon.webp`
+    ? `${ART_ROOT}/guardians/${slugify(b.defender.name)}/icon.webp`
     : iconFor(b.defender.name, "hero");
 }
 

@@ -1,5 +1,4 @@
-// Real Clash of Clans spell & per-building rubble overlays extracted from buildings.sc / vfx_spells.sc
-// and served from R2 (`plan-assets.clashk.ing/sprites/fx/...`, or `/.proxy/studio-assets/...` in Discord).
+// Local spell and rubble overlays.
 // Anchors are in native 1x SC pixels relative to the building's isometric footprint center.
 import type { Vec } from "../api";
 import { assetUrl } from "./kit";

@@ -7,7 +7,7 @@ import {
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { SavedArmy } from "../api";
 import { deleteArmy, importArmyLink, importFiles, isVideoFile, loadDemo, loadIdeas, presetArmies, type ImportProgress } from "../actions";
-import { ART, CDN, display, iconFor, isTrapFamily, townHallIcon } from "../assets";
+import { ART, ART_ROOT, display, iconFor, isTrapFamily, townHallIcon } from "../assets";
 import { buildingSlots, selectAllOfFamily } from "../edit";
 import { hasStandaloneEquipmentPreview, isDirectionalEquipment, orderedSteps, type PlanItem } from "../plan";
 import { currentImpact, playbackDuration, requestRender, transient } from "../map/view";
@@ -649,7 +649,7 @@ export function MobilePlanPanel({ onExport }: { onExport: () => void }) {
           </div>
           <div className="m-drop-grid">
             {shownPalette.map((entry) => {
-              const art = CDN + "/" + entry.art;
+              const art = ART_ROOT + "/" + entry.art;
               const active = placing?.name === entry.name;
               const area = entry.group === "spells" || hasStandaloneEquipmentPreview(entry.slug) || spells.some((spell) => spell.slug === entry.slug && spell.kind === "equipment");
               return (
@@ -698,7 +698,7 @@ export function MobilePlanPanel({ onExport }: { onExport: () => void }) {
               <div className="m-drop-grid">
                 {armyPieces.map(({ entry, total }) => {
                   if (!entry) return null;
-                  const art = CDN + "/" + entry.art;
+                  const art = ART_ROOT + "/" + entry.art;
                   const { name, slug, group: grp } = entry;
                   const active = placing?.name === name;
                   const placed = placedCountForEntry(armyUsed, entry);
